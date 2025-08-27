@@ -14,7 +14,7 @@ const FooterAbout: React.FC = () => {
   return (
     <div className="space-y-4 text-center md:text-left">
       <img
-        src="/images/logo.png"
+        src="/images/astro18.png"
         alt="Astrologer Yashika Ji"
         className="mx-auto md:mx-0 w-40"
       />

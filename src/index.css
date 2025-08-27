@@ -8,6 +8,8 @@ html, body, #root {
   width: 100%;
   min-height: 100%;
   display: block;
+  overflow-x: hidden;
+  display: block;
 }
 
 @theme {

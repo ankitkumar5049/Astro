@@ -3,15 +3,15 @@ const Strings = {
   bannerMessage: "✨ Welcome to our website! Stay tuned for updates ✨",
 
   hero: {
-    title: "World Famous ASTROLOGER",
+    title: "WORLD FAMOUS ASTROLOGER",
     subtitle: "GET RID OF ALL YOUR LIFE PROBLEM",
     services: "Astrologer | Tarot Card | Numerologist",
     contact: "FEEL FREE TO CONTACT US NOW",
   },
 
   about: {
-    title:"World Famous Guru Maa Yashika Ji",
-    heading: "About Guru Maa Yashika Ji",
+    title:"World Famous Begum Fatima",
+    heading: "About Begum Fatima",
     subheading: "Internationally Renowned Vedic Astrologer",
   },
 
@@ -23,15 +23,15 @@ const Strings = {
   },
 
   ABOUT_SECTION: {
-    TITLE: "Guru Maa Yashika Ji",
+    TITLE: "Begum Fatima",
     INTRO:
-      "Welcome to the mystical realm guided by the celestial wisdom of Astrologer Yashika Ji. With an unwavering passion for astrology, tarot cards, and numerology, Yashika Ji is a seasoned practitioner committed to unraveling the cosmic mysteries and offering profound insights into life’s intricate tapestry.",
+      "Welcome to the mystical realm guided by the celestial wisdom of Astrologer Begum Fatima. With an unwavering passion for astrology, tarot cards, and numerology, Begum Fatima is a seasoned practitioner committed to unraveling the cosmic mysteries and offering profound insights into life’s intricate tapestry.",
 
     DESCRIPTION_1:
-      "Guru Maa Yashika Ji is more than a skilled practitioner—she is a beacon of solace for those navigating the complexities of life. With a unique blend of astrological expertise, intuitive tarot readings, and precise numerological analysis, Yashika Ji has earned a reputation for providing accurate remedies, solutions, and predictions.",
+      "Begum Fatima is more than a skilled practitioner—she is a beacon of solace for those navigating the complexities of life. With a unique blend of astrological expertise, intuitive tarot readings, and precise numerological analysis, Begum Fatima has earned a reputation for providing accurate remedies, solutions, and predictions.",
 
     DESCRIPTION_2:
-      "Yashika Ji’s divine journey involves delving into the cosmic energies to decode the patterns that shape our destinies. Her services span a wide spectrum, addressing issues such as love problems, breakup dilemmas, challenges in love marriages, and navigating the complexities of divorce. Business hurdles find resolution under her guidance, and debt relief becomes a tangible reality through her astrological insights.",
+      "Begum Fatima’s divine journey involves delving into the cosmic energies to decode the patterns that shape our destinies. Her services span a wide spectrum, addressing issues such as love problems, breakup dilemmas, challenges in love marriages, and navigating the complexities of divorce. Business hurdles find resolution under her guidance, and debt relief becomes a tangible reality through her astrological insights.",
 
     ACCORDION: {
       HUSBAND_WIFE: {
@@ -61,7 +61,7 @@ const Strings = {
         id: 1,
         title: "Break-up Problem",
         description:
-          "Yashika Ji provides empathetic guidance and actionable insights to navigate the emotional turmoil of a break-up, helping individuals find closure and move forward with resilience.",
+          "Begum Fatima provides empathetic guidance and actionable insights to navigate the emotional turmoil of a break-up, helping individuals find closure and move forward with resilience.",
         button: "Call Now",
         image: "/images/astro12.jpg",
       },
@@ -69,7 +69,7 @@ const Strings = {
         id: 2,
         title: "Bring Ex Love Back",
         description:
-          "Utilizing her profound astrological insights and spiritual expertise, Yashika Ji assists in rekindling the flame of lost love, guiding clients on a transformative journey to bring back their ex-love.",
+          "Utilizing her profound astrological insights and spiritual expertise, Begum Fatima assists in rekindling the flame of lost love, guiding clients on a transformative journey to bring back their ex-love.",
         button: "Call Now",
         image: "/images/astro13.jpg",
       },
@@ -77,7 +77,7 @@ const Strings = {
         id: 3,
         title: "Marriage Problem",
         description:
-          "For those caught in the complexities of unrequited love, Yashika Ji offers a unique blend of celestial wisdom and practical advice, fostering emotional healing and harmony.",
+          "For those caught in the complexities of unrequited love, Begum Fatima offers a unique blend of celestial wisdom and practical advice, fostering emotional healing and harmony.",
         button: "Call Now",
         image: "/images/astro14.jpeg",
       },
@@ -110,29 +110,29 @@ ASTRO_CARDS: [
     id: 1,
     title: "01",
     description:
-      "Yashika Ji delves into the cosmic energies, offering personalized insights to answer the poignant question of whether a past love will return, providing hope and clarity for the future.",
+      "Begum Fatima delves into the cosmic energies, offering personalized insights to answer the poignant question of whether a past love will return, providing hope and clarity for the future.",
     button: "Call Now",
   },
   {
     id: 2,
     title: "02",
     description:
-      "Yashika Ji’s holistic approach to marital discord involves a deep understanding of the celestial influences on relationships, providing tailored solutions to bring harmony and understanding between spouses.",
+      "Begum Fatima’s holistic approach to marital discord involves a deep understanding of the celestial influences on relationships, providing tailored solutions to bring harmony and understanding between spouses.",
     button: "Call Now",
   },
   {
     id: 3,
     title: "03",
     description:
-      "Navigating the societal challenges of intercaste unions, Yashika Ji uses her astrological acumen to align cosmic energies, facilitating a harmonious path for couples seeking to bridge cultural divides.",
+      "Navigating the societal challenges of intercaste unions, Begum Fatima uses her astrological acumen to align cosmic energies, facilitating a harmonious path for couples seeking to bridge cultural divides.",
     button: "Call Now",
   },
 ],
 
 SERVICE_SECTION: {
-  TITLE: "Yashika Ji's Astrology & Vastu Services",
+  TITLE: "Begum Fatima's Astrology & Vastu Services",
   SUBTITLE:
-    "Experience the transformative power of the best astrologer in India. Yashika Ji’s can help you with your career, relationships, or health. Her expert guidance will help you navigate your unique life path with confidence and clarity.",
+    "Experience the transformative power of the best astrologer in India. Begum Fatima’s can help you with your career, relationships, or health. Her expert guidance will help you navigate your unique life path with confidence and clarity.",
   SERVICES: [
     {
       id: 1,
@@ -145,21 +145,21 @@ SERVICE_SECTION: {
       id: 2,
       title: "Matchmaking",
       description:
-        "Yashika Ji facilitates the union of hearts, overcoming societal barriers, and providing astrological support",
+        "Begum Fatima facilitates the union of hearts, overcoming societal barriers, and providing astrological support",
       image: "/images/astro6.png",
     },
     {
       id: 3,
       title: "Lost Love Back",
       description:
-        "With a combination of astrological prowess and spiritual interventions, Yashika Ji guides individuals",
+        "With a combination of astrological prowess and spiritual interventions, Begum Fatima guides individuals",
       image: "/images/astro7.png",
     },
     {
       id: 4,
       title: "Healing Spell",
       description:
-        "Drawing upon mystical energies, Yashika Ji casts powerful spells for relationship healing",
+        "Drawing upon mystical energies, Begum Fatima casts powerful spells for relationship healing",
       image: "/images/astro8.png",
     },
   ],
@@ -203,7 +203,7 @@ insights: {
 
   footer: {
   about:
-    "Guru Maa Yashika Ji, a beacon of celestial guidance, offers a diverse array of services to address the intricate facets of love, relationships, and marital harmony.",
+    "Begum Fatima, a beacon of celestial guidance, offers a diverse array of services to address the intricate facets of love, relationships, and marital harmony.",
   services: {
     title: "Main Services",
     items: [
@@ -230,7 +230,7 @@ insights: {
 
   tagline: "Best Astrology Solution",
   profession: "ASTROLOGER",
-  name: "Yashika Ji"
+  name: "Begum Fatima"
 };
 
 export default Strings;

@@ -3,6 +3,7 @@ import { ThumbsUp, ShieldCheck, Lock } from "lucide-react"; // you can replace w
 import SectionHeading from "../uiComponents/UiComponents";
 import { COLORS } from "../../constants/colors/Color";
 import Strings from "../../constants/strings/string";
+import { openDialer } from "../../utils/Utils";
 
 const FeatureSection: React.FC = () => {
   const features = [
@@ -58,6 +59,7 @@ const FeatureSection: React.FC = () => {
                 {item.title}
               </h3>
               <button 
+              onClick={() => openDialer("+919876543210")}
               className="btn-gold px-6 py-3 rounded-lg font-semibold shadow-lg transition-transform transform hover:scale-105"
               // style={{ backgroundColor: COLORS.goldPrimary }}
               >

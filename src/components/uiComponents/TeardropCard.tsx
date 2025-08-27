@@ -2,6 +2,7 @@
 
 import React from "react";
 import { COLORS } from "../../constants/colors/Color";
+import { openDialer } from "../../utils/Utils";
 
 interface TeardropCardProps {
   title: string;
@@ -17,7 +18,9 @@ const TeardropCard: React.FC<TeardropCardProps> = ({ title, description, buttonT
         {title}
       </div>
       <p className="text-center text-gray-700 mt-20 px-4 text-sm">{description}</p>
-      <button className="btn-gold px-6 py-3 rounded-lg font-semibold shadow-lg transition-transform transform hover:scale-105"
+      <button 
+      onClick={() => openDialer("+919876543210")}
+      className="btn-gold px-6 py-3 rounded-lg font-semibold shadow-lg transition-transform transform hover:scale-105"
       >
         {buttonText}
       </button>
